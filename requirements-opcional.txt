@@ -1,0 +1,6 @@
+# Optional dependencies for the PCA/UMAP comparison in lesson 07.
+-r requirements.txt
+umap-learn==0.5.12
+numba==0.60.0
+pynndescent==0.6.0
+ipywidgets>=8.1,<9

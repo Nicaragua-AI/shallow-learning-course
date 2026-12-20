@@ -1,0 +1,8 @@
+# Course environment. Python 3.11 or 3.12 is recommended.
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+matplotlib==3.9.4
+scikit-learn==1.6.1
+ipykernel==6.31.0
+jupyterlab>=4.2,<5
