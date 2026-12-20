@@ -1,6 +1,6 @@
 # Introducción al aprendizaje automático
 
-Un curso práctico e introductorio en español. Aprenderás a formular problemas, preparar datos, construir modelos clásicos (*shallow learning*) y comprobar si generalizan. Termina con una red neuronal de una capa oculta como puente al aprendizaje profundo.
+Aprenderás a formular problemas, preparar datos, construir modelos clásicos (*shallow learning*) y comprobar si generalizan. Termina con una red neuronal de una capa oculta como puente al aprendizaje profundo.
 
 **Puedes empezar sin haber programado antes y sin instalar nada si prefieres usar Google Colab.** La lección 00 enseña a ejecutar un notebook, usar variables, listas, funciones y bucles, y leer una tabla. Las siguientes introducen machine learning con situaciones cotidianas y ejemplos pequeños antes de presentar los algoritmos. No se presupone cálculo avanzado; las fórmulas tienen explicaciones y pueden leerse en una segunda pasada. El curso se puede completar con CPU o en Google Colab gratuito, sin GPU ni servicios de pago. Los ejemplos cotidianos de tiendas, entregas, café y bibliotecas son situaciones hipotéticas: los datos utilizados son conjuntos educativos o sintéticos.
 
@@ -22,10 +22,10 @@ Sigue la numeración. Primero aprenderás a leer y modificar instrucciones; desp
 | 07 | [PCA y UMAP](07_Reduccion_de_dimensionalidad.ipynb) | ¿Qué conservamos al comprimir variables? | 240–300 min | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicaragua-AI/shallow-learning-course/blob/main/07_Reduccion_de_dimensionalidad.ipynb) |
 | 08 | [Redes neuronales poco profundas](08_Redes_neuronales_poco_profundas.ipynb) | ¿Qué aporta una capa oculta? | 270–330 min | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicaragua-AI/shallow-learning-course/blob/main/08_Redes_neuronales_poco_profundas.ipynb) |
 
-Para un grupo de estudio, divide cada notebook en sesiones de 60–90 minutos y practica en parejas. **00–03 forman la base**: dedica tiempo a explicarlos con tus palabras antes de pasar a **04–08**, que amplían las herramientas. Cada notebook es autónomo en código, pero usa conceptos de los anteriores. El curso incluye **50 actividades**: seis de programación inicial, dos prácticas acompañadas en cada lección de ML y 28 retos de consolidación, con pistas y soluciones.
+ **00–03 forman la base**: dedica tiempo a explicarlos con tus palabras antes de pasar a **04–08**, que amplían las herramientas. Cada notebook es autónomo en código, pero usa conceptos de los anteriores. El curso incluye **50 actividades**: seis de programación inicial, dos prácticas acompañadas en cada lección de ML y 28 retos de consolidación, con pistas y soluciones.
 
 <details>
-<summary><strong>Calendario sugerido para club de estudio (12 sesiones de 90 min)</strong></summary>
+<summary><strong>Calendario de estudio sugerido (12 sesiones de 90 min)</strong></summary>
 
 | Sesiones | Contenido sugerido | Punto de pausa natural |
 |---|---|---|
@@ -138,13 +138,9 @@ Sin UMAP, las nueve lecciones funcionan con normalidad (la lección 07 ejecuta P
 
 Ejecuta con `Shift + Enter`. Para comprobar que no dependes del orden de ejecución anterior, usa **Restart Kernel and Run All Cells / Reiniciar kernel y ejecutar todo**. Las celdas de ejercicios vacías no causan errores. Las soluciones se ejecutan también al ejecutar todo, aunque algunos editores las muestren plegadas. Los notebooks se distribuyen sin salidas guardadas para mantener un repositorio ligero y reproducible.
 
-No hay entregas en foros ni generación de reportes. La práctica, las tablas, las figuras y las respuestas breves permanecen en el notebook; el código del curso no exporta documentos ni resultados a archivos. La única escritura adicional opcional es la caché de la descarga de MNIST.
-
-Los videos se enlazan con autor, idioma y propósito. Se incluyen materiales en español y recursos de StatQuest en inglés. Los subtítulos y traducciones automáticas dependen de YouTube; **no necesitas entender inglés para seguir las explicaciones del curso**. Las descripciones y el Markdown están en español; todo el código —identificadores, funciones, comentarios, mensajes y etiquetas de gráficos— está en inglés. Las referencias técnicas usan los mismos nombres que el código.
+Los videos se enlazan con autor, idioma y propósito. Se incluyen materiales en español y recursos de StatQuest en inglés.
 
 ## Mini glosario inglés → español (código y gráficos)
-
-Todo el código y las etiquetas de gráficos del curso están en inglés para coincidir con la documentación oficial. Puedes tener esta tabla a mano mientras estudias:
 
 | Inglés en el código | Significado en el curso | Inglés en el código | Significado en el curso |
 |---|---|---|---|
@@ -155,22 +151,9 @@ Todo el código y las etiquetas de gráficos del curso están en inglés para co
 | `shape` / `sample` | Dimensiones `(filas, columnas)` / observación | `missing` / `imputer` | Valor ausente / regla para imputar ausencias |
 | `scaler` / `pipeline` | Escalador / cadena de pasos encadenados | `epoch` / `batch` | Época (vuelta completa) / lote de ejemplos |
 
-## Hábitos que repetiremos
-
-- Formular el objetivo y comprobar que las entradas existen al predecir.
-- Reservar prueba antes de explorar relaciones y elegir modelos.
-- Aprender imputación, escalado y reducción dentro del entrenamiento; en CV, dentro de cada bloque.
-- Comparar con referencias sencillas y seleccionar la métrica antes de ver resultados.
-- Interpretar errores, variación entre particiones y limitaciones de los datos.
-- Separar asociación de causalidad y resultados educativos de aplicaciones reales.
-
-En datos temporales se evalúa el futuro; si hay varias filas de una persona o entidad, se separan grupos. Las particiones aleatorias de este curso son decisiones para sus conjuntos educativos, no una plantilla universal.
-
 ## Datos y procedencia
 
-Consulta [datos/README.md](datos/README.md) para fuentes y verificación del CSV. No hay archivos privados ni credenciales. Iris, diabetes, Wisconsin y dígitos pequeños vienen con scikit-learn; medias lunas y nubes de puntos se generan con semillas fijas.
-
-Los contenidos reorganizan los ocho notebooks aportados para el curso y añaden una lección 00 de programación desde cero. Los recursos externos se atribuyen mediante enlaces a sus autores y documentación; no se reproducen videos ni transcripciones. El material conserva las familias de algoritmos originales, añade bagging explícito y corrige preparación, evaluación y explicaciones. La decisión de licencia del material del curso corresponde al repositorio; los conjuntos y recursos externos mantienen sus condiciones de origen.
+Consulta [datos/README.md](datos/README.md) para fuentes y verificación del CSV. No hay archivos privados ni credenciales.
 
 | Archivo original | Lección resultante |
 |---|---|
